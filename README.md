@@ -41,7 +41,7 @@ first-take-website/
 
 1. **Brand & Editorial Design System:** Monochromatic charcoal (`#242424`), deep black (`#0B0B0D`), metallic black (`#171719`), cream (`#F4F1EA`), and pure white (`#FFFFFF`) palette with restrained soft lilac (`#B7A6D9`) and bright yellow (`#F4E600`) accents, paired with **Cambria** primary typography and **DM Sans** UI controls.
 2. **Interactive Industry Directory (11 Categories):** Visitors can switch between Educational Institutions, Churches, Real Estate, Cleaning & Domestic Staffing, Salons, Chefs & Catering, Influencers/Creators/MCs, Taxi & Transport, Business Consultants, Construction, and Other Businesses—with direct pre-fill into the quotation form.
-3. **Adaptive Request a Quote Form:** Dynamically reveals industry-specific follow-up questions based on selected business categories, includes honeypot spam protection, submits via HTTPS AJAX (`formsubmit.co` routed to `thefirsttakels@gmail.com`), and generates pre-filled WhatsApp (`+266 6272 6849`) and Email fallback links if a browser blocks external form endpoints.
+3. **Adaptive Request a Quote Form:** Dynamically reveals industry-specific follow-up questions based on selected business categories, includes honeypot spam protection, submits via HTTPS AJAX (`formsubmit.co` routed to `thefirsttakels@gmail.com`), and generates pre-filled WhatsApp (`+266 6328 2408`) and Email fallback links if a browser blocks external form endpoints.
 4. **Accessibility & Performance:** WCAG 2.2 AA contrast discipline, keyboard focus states, skip links, `prefers-reduced-motion` support, and optimised local photography.
 
 ---
